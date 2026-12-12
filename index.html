@@ -83,3 +83,209 @@ creativity and modern technology.</p>
 </body>
 </html>
 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himanshu Innovex | Official Website</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+body{
+ font-family:Arial,sans-serif;
+ background:#0b1020;
+ color:white;
+}
+header{
+ background:#111a30;
+ padding:22px 15px;
+ text-align:center;
+ font-size:25px;
+ font-weight:bold;
+ color:#00d9ff;
+ letter-spacing:1px;
+}
+.hero{
+ text-align:center;
+ padding:85px 20px;
+}
+.hero h1{
+ font-size:38px;
+ margin-bottom:20px;
+}
+.hero h1 span{color:#00d9ff}
+p{
+ color:#cbd5e1;
+ line-height:1.8;
+}
+.btn{
+ display:inline-block;
+ margin-top:25px;
+ padding:14px 28px;
+ background:#00d9ff;
+ color:#07111f;
+ text-decoration:none;
+ border-radius:30px;
+ font-weight:bold;
+}
+section{
+ padding:55px 20px;
+ text-align:center;
+}
+h2{
+ font-size:32px;
+ margin-bottom:30px;
+}
+.card{
+ background:#192640;
+ padding:30px 20px;
+ margin:16px auto;
+ max-width:550px;
+ border-radius:22px;
+ cursor:pointer;
+ transition:0.3s;
+ border:1px solid transparent;
+}
+.card:hover{
+ transform:translateY(-5px);
+ border-color:#00d9ff;
+}
+.card h3{
+ font-size:23px;
+ margin-bottom:10px;
+ color:#00d9ff;
+}
+.details{
+ display:none;
+ background:#111a30;
+ padding:25px;
+ border-radius:18px;
+ max-width:550px;
+ margin:-5px auto 20px;
+ text-align:left;
+}
+.details p{margin-bottom:12px}
+.details a{
+ color:#00d9ff;
+ text-decoration:none;
+ font-weight:bold;
+}
+.contact{
+ background:#111a30;
+}
+footer{
+ background:#111a30;
+ text-align:center;
+ padding:35px 15px;
+ color:#cbd5e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>HIMANSHU INNOVEX</header>
+
+<div class="hero">
+<h1>Welcome to <span>Himanshu Innovex</span></h1>
+<p>Innovation | Technology | Digital Solutions</p>
+<p>Building a Smarter and Digital Future.</p>
+<a href="#services" class="btn">Explore Services</a>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<div class="card">
+<p>Himanshu Innovex is a vision for innovation,
+creativity and modern technology.</p>
+<p>We believe in building a smarter digital future
+through technology and creativity.</p>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="card" onclick="toggle('web')">
+<h3>Web Development</h3>
+<p>Click to explore more +</p>
+</div>
+<div class="details" id="web">
+<h3>Web Development</h3>
+<p>We create modern, responsive and professional websites.</p>
+<p>Our services include:</p>
+<p>✓ Business Websites</p>
+<p>✓ Personal Portfolio Websites</p>
+<p>✓ Landing Pages</p>
+<p>✓ Website Design</p>
+</div>
+
+<div class="card" onclick="toggle('digital')">
+<h3>Digital Solutions</h3>
+<p>Click to explore more +</p>
+</div>
+<div class="details" id="digital">
+<h3>Digital Solutions</h3>
+<p>Smart digital solutions to help businesses grow.</p>
+<p>Our services include:</p>
+<p>✓ Digital Branding</p>
+<p>✓ Online Business Presence</p>
+<p>✓ Creative Digital Ideas</p>
+<p>✓ Business Promotion</p>
+</div>
+
+<div class="card" onclick="toggle('tech')">
+<h3>Technology & Innovation</h3>
+<p>Click to explore more +</p>
+</div>
+<div class="details" id="tech">
+<h3>Technology & Innovation</h3>
+<p>Exploring modern technology and innovative ideas.</p>
+<p>Our focus areas:</p>
+<p>✓ Modern Technology</p>
+<p>✓ Creative Ideas</p>
+<p>✓ Smart Solutions</p>
+<p>✓ Future Innovation</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>Have a project or an idea?</p>
+<p>Let's build something amazing together!</p>
+<a class="btn" href="mailto:contact@himanshuinnovex.com">
+Email Us
+</a>
+</section>
+
+<footer>
+<p>© 2026 Himanshu Innovex</p>
+<p>All Rights Reserved.</p>
+</footer>
+
+<script>
+function toggle(id){
+ const box=document.getElementById(id);
+ const isOpen=box.style.display==="block";
+
+ document.querySelectorAll(".details").forEach(item=>{
+  item.style.display="none";
+ });
+
+ if(!isOpen){
+  box.style.display="block";
+ }
+}
+</script>
+
+</body>
+</html>
+
