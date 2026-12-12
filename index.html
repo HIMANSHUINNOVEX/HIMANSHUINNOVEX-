@@ -1,78 +1,142 @@
-<a href="#home">Welcome Home</a>
-<section id="home" class="hero">
-    <h1>
-        Welcome to
-        <span>Himanshu Innovex</span>
-    </h1>
 
-    <p>Innovation | Technology | Digital Solutions</p>
-    <p>Building a Smarter and Digital Future.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIMANSHU INNOVEX</title>
 
-    <a href="#services" class="explore-btn">
-        Explore More
-    </a>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#080e1e;color:white;font-family:'Outfit',sans-serif}
+header{background:#141e35;padding:24px 10px;text-align:center;border-bottom:1px solid #00dfff33}
+.logo{color:#00dfff;font-size:26px;font-weight:800;letter-spacing:1px}
+.hero{min-height:750px;padding:120px 20px;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at center,#142c4b,transparent 65%),#080e1e}
+.hero-content{max-width:850px}
+.hero h1{font-size:clamp(42px,9vw,72px);line-height:1.3;margin-bottom:45px}
+.hero h1 span{display:block;color:#00dfff}
+.tagline{font-size:clamp(16px,3vw,23px);color:#c4cede;margin-bottom:35px}
+.hero p{font-size:18px;color:#b8c6d9;margin-bottom:55px}
+.btn{display:inline-block;padding:17px 40px;background:#00dfff;color:#061020;border-radius:50px;text-decoration:none;font-size:19px;font-weight:800;transition:.3s;cursor:pointer;border:none}
+.btn:hover{background:white;transform:translateY(-4px);box-shadow:0 0 25px #00dfff77}
+section{padding:85px 20px;scroll-margin-top:20px}
+.heading{text-align:center;font-size:36px;font-weight:800;margin-bottom:45px}
+.heading span{color:#00dfff}
+.about-box{max-width:850px;margin:auto;padding:55px 30px;border-radius:25px;background:#192742;text-align:center}
+.about-box p{color:#c4cede;font-size:20px;line-height:1.9}
+.services-section{background:#0b1427}
+.service-container{max-width:900px;margin:auto}
+.service-box{display:block;padding:40px 20px;margin:25px 0;border-radius:22px;background:#192742;color:white;text-decoration:none;text-align:center;font-size:23px;border:1px solid #00dfff22;transition:.3s}
+.service-box:hover{border-color:#00dfff;background:#203655;transform:translateY(-5px)}
+.service-box span{display:block;font-size:38px;margin-bottom:12px}
+.details{max-width:850px;margin:20px auto;padding:45px 25px;background:#192742;border-radius:22px;border-left:4px solid #00dfff;text-align:center}
+.details h2{color:#00dfff;margin-bottom:18px}
+.details p{color:#c4cede;font-size:18px;line-height:1.8}
+.details .btn{margin-top:20px}
+.vision-box{max-width:850px;margin:auto;padding:40px 25px;text-align:center;background:#192742;border-radius:22px}
+.vision-box p{color:#c4cede;font-size:19px;line-height:1.9}
+.contact{text-align:center;background:#0b1427}
+.contact p{color:#c4cede;font-size:18px;margin-bottom:25px}
+footer{padding:30px 15px;text-align:center;background:#050a15;color:#aebbd0;line-height:2}
+footer span{color:#00dfff;font-weight:700}
+@media(max-width:600px){
+.logo{font-size:22px}
+.hero{min-height:750px;padding:100px 18px}
+.hero h1{font-size:43px}
+.hero p{font-size:16px}
+.heading{font-size:29px}
+.about-box{padding:40px 22px}
+.about-box p{font-size:17px}
+.service-box{font-size:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">HIMANSHU INNOVEX</div>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Welcome to<span>Himanshu<br>Innovex</span></h1>
+<div class="tagline">Innovation | Technology | Digital Solutions</div>
+<p>Building a Smarter and Digital Future.</p>
+<a href="#about" class="btn">Explore More</a>
+</div>
 </section>
-<section id="services">
-    <h2>Our Services</h2>
 
-    <div class="service-box">
-        <a href="#web-development">Web Development</a>
-    </div>
+<section id="about">
+<h2 class="heading">About Us</h2>
+<div class="about-box">
+<p>Himanshu Innovex is a vision for innovation, creativity and modern technology. We believe in exploring new ideas and building a smarter digital future.</p>
+</div>
+</section>
 
-    <div class="service-box">
-        <a href="#digital-solutions">Digital Solutions</a>
-    </div>
+<section class="services-section" id="services">
+<h2 class="heading">Our Services</h2>
+<div class="service-container">
 
-    <div class="service-box">
-        <a href="#technology">Technology & Innovation</a>
-    </div>
+<a href="#web-development" class="service-box">
+<span>💻</span>Web Development
+</a>
+
+<a href="#digital-solutions" class="service-box">
+<span>🌐</span>Digital Solutions
+</a>
+
+<a href="#technology" class="service-box">
+<span>⚡</span>Technology & Innovation
+</a>
+
+</div>
 </section>
 
 <section id="web-development">
-    <h2>Web Development</h2>
-    <p>We create modern and responsive websites.</p>
+<div class="details">
+<h2>Web Development</h2>
+<p>We create modern, beautiful, responsive and user-friendly websites for a better digital experience.</p>
+<a href="#services" class="btn">Back to Services</a>
+</div>
 </section>
 
 <section id="digital-solutions">
-    <h2>Digital Solutions</h2>
-    <p>We provide smart digital solutions.</p>
+<div class="details">
+<h2>Digital Solutions</h2>
+<p>We explore smart digital ideas, creative solutions and modern technologies.</p>
+<a href="#services" class="btn">Back to Services</a>
+</div>
 </section>
 
 <section id="technology">
-    <h2>Technology & Innovation</h2>
-    <p>Building a smarter digital future.</p>
+<div class="details">
+<h2>Technology & Innovation</h2>
+<p>Discovering new possibilities through modern technology, innovation and creative thinking.</p>
+<a href="#services" class="btn">Back to Services</a>
+</div>
 </section>
-html {
-    scroll-behavior: smooth;
-}
 
-.explore-btn {
-    display: inline-block;
-    background: #00d9f5;
-    color: #071020;
-    padding: 18px 45px;
-    border-radius: 50px;
-    text-decoration: none;
-    font-size: 20px;
-    font-weight: bold;
-    margin-top: 25px;
-}
+<section id="vision">
+<h2 class="heading">Our Vision</h2>
+<div class="vision-box">
+<p>Our vision is to encourage innovation, explore technology and create a smarter, more connected and digital future.</p>
+</div>
+</section>
 
-.service-box {
-    background: #192641;
-    padding: 35px;
-    margin: 20px;
-    border-radius: 20px;
-    text-align: center;
-}
+<section class="contact" id="contact">
+<h2 class="heading">Contact Us</h2>
+<p>Have an idea? Let's build a better digital future.</p>
+<a href="#home" class="btn">Back to Home</a>
+</section>
 
-.service-box a {
-    color: white;
-    text-decoration: none;
-    font-size: 23px;
-    display: block;
-}
+<footer>
+© 2026 <span>HIMANSHU INNOVEX</span><br>
+All Rights Reserved.<br>
+Think Beyond. Create The Future.
+</footer>
 
-section {
-    scroll-margin-top: 30px;
-}
+</body>
+</html>
